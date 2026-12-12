@@ -7,7 +7,7 @@ fill 1014 38 964 980 30 985 minecraft:barrier hollow
 
 summon minecraft:text_display 997 33.525 982 {Tags:["mw.mode","mw.lang.game_launcher"],billboard:"center"}
 summon minecraft:armor_stand 997 31 982 {Tags:["mw.mode","mw.lang.click_me"],NoGravity:1b,Invulnerable:1b,ShowArms:1b,DisabledSlots:2097151,Rotation:[180.0f,0.0f],NoBasePlate:1b,CustomNameVisible:1b}
-summon minecraft:interaction 997 30.5 982 {Tags:["mw.game_launcher"],width:1,height:2}
+summon minecraft:interaction 997 31 982 {Tags:["mw.game_launcher"],width:1,height:2}
 setblock 997 31 981 minecraft:dark_oak_wall_sign[facing=north]{allow_op_features:1b,front_text:{messages:[{"text":"","click_event":{"action":"run_command","command":"function mw:event/next_mode"}},{"text":""},{"text":""},{"text":""}]}}
 
 summon minecraft:text_display 997 33.525 970 {Tags:["mw.lang.lang_picker"],billboard:"center"}

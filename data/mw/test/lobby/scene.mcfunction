@@ -2,6 +2,7 @@
 # Building the lobby summons every interactive element.
 await loaded 997 31 976
 assert entity @e[type=minecraft:interaction,tag=mw.game_launcher]
+assert entity @e[type=minecraft:interaction,tag=mw.game_launcher,x=997.5,y=31,z=982.5,distance=..0.01]
 assert entity @e[type=minecraft:interaction,tag=mw.lang]
 assert result 8 run execute if entity @e[type=minecraft:interaction,tag=mw.team]
 assert entity @e[type=minecraft:interaction,tag=mw.team,tag=mw.black]
