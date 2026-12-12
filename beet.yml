@@ -5,8 +5,4 @@ data_pack:
 require:
   - beet_pack
 
-meta:
-  forceload:
-    - "950 950 1050 1060"
-
 output: build
